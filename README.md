@@ -1,5 +1,6 @@
 # Release checklist (Git practice app)
-for demo purpose
+for demo purpose created by sanket jadhav
+
 A small web app used only to practise Git. No build step and no dependencies.
 
 ## Run it
